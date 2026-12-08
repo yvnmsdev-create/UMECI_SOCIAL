@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#8b0000">
+  <title>Nouveau mot de passe — CampusConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/auth.css"><link rel="stylesheet" href="../css/theme.css"><link rel="stylesheet" href="../css/school-theme.css">
+</head>
+<body class="auth-page" data-page="reset-password">
+  <header class="auth-header"><a class="brand" href="../index.html"><span class="brand-mark">C</span><span>Campus<span class="brand-accent">Connect</span></span></a><a href="connexion.html" class="back-link"><span>←</span> Retour à la connexion</a></header>
+  <main class="auth-layout login-layout">
+    <section class="auth-story"><div class="auth-story-inner"><span class="auth-kicker"><i></i> TON ESPACE UMECI</span><h1>Un nouveau<br>départ,<br><span>en sécurité.</span></h1><p>Choisis un nouveau mot de passe pour retrouver ton espace CampusConnect.</p><div class="auth-orb orb-a"></div><div class="auth-orb orb-b"></div><span class="auth-story-index">ABIDJAN · COCODY</span></div></section>
+    <section class="auth-form-side"><div class="auth-form-wrap login-form-wrap"><div class="form-heading"><span class="eyebrow"><span class="eyebrow-line"></span> RÉCUPÉRATION DU COMPTE</span><h2>Choisis un nouveau mot de passe.</h2><p>Le lien reçu par e-mail t’autorise à effectuer ce changement.</p></div>
+      <form id="reset-password-form" novalidate><div id="reset-password-fields" hidden><label class="field"><span>Nouveau mot de passe</span><div class="password-wrap"><input name="password" type="password" autocomplete="new-password" minlength="8" required><button type="button" class="show-password" data-password-toggle>Afficher</button></div><small class="field-error"></small></label><label class="field"><span>Confirmer le mot de passe</span><input name="confirmation" type="password" autocomplete="new-password" minlength="8" required><small class="field-error"></small></label><button class="button button-primary button-full" type="submit">Enregistrer le nouveau mot de passe <span>↗</span></button></div><small class="form-error" id="reset-password-message" role="status">Vérification du lien…</small></form>
+    </div></section>
+  </main><div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="../js/supabase-config.js"></script><script src="../js/app.js" defer></script><script src="../js/reinitialisation.js" defer></script>
+</body>
+</html>

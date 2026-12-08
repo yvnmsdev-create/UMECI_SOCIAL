@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8b0000">
+  <meta name="description" content="Découvre les filières, associations et groupes d’étude CampusConnect UMECI.">
+  <title>Communautés — CampusConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/social.css">
+  <link rel="stylesheet" href="../css/community.css">
+<link rel="stylesheet" href="../css/school-theme.css">
+</head>
+<body data-page="community">
+  <header class="community-header">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span>Campus<span class="brand-accent">Connect</span></span></a>
+    <nav aria-label="Navigation principale"><a href="../index.html">Fil d’actualité</a><a class="active" href="communaute.html">Communautés</a><a href="../index.html#evenements">Événements</a></nav>
+    <a class="community-profile-link" href="profil.html"><span class="avatar" data-user-avatar>É</span><span data-user-name>Mon profil</span><span>↗</span></a>
+  </header>
+  <main class="community-main">
+    <a class="community-back" href="../index.html">← Retour au fil</a>
+    <section class="community-hero"><div><span class="eyebrow"><span class="eyebrow-line"></span> FOI · VERTU · CONNAISSANCE</span><h1>Trouve ton <span>collectif.</span></h1><p>Rencontre les étudiants de ta filière, découvre les projets du campus ou forme un groupe pour réviser.</p></div><div class="community-hero-mark" aria-hidden="true"><span>UMECI</span><small>SEMPER<br>ALTIOR</small></div></section>
+    <section class="community-toolbar" aria-label="Explorer les communautés"><div class="community-filters" role="tablist" aria-label="Catégories de communautés"><button class="community-filter active" type="button" data-community-filter="all" aria-selected="true">Tout</button><button class="community-filter" type="button" data-community-filter="association" aria-selected="false">Associations</button><button class="community-filter" type="button" data-community-filter="filiere" aria-selected="false">Filières</button><button class="community-filter" type="button" data-community-filter="study" aria-selected="false">Groupes d’étude</button><button class="community-filter" type="button" data-community-filter="students" aria-selected="false">Étudiants</button></div><label class="community-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="community-search" type="search" placeholder="Rechercher une filière ou un groupe" aria-label="Rechercher dans les communautés"></label></section>
+    <div class="community-countline"><span id="community-count">Communautés du campus</span><span class="community-live"><i></i> UMECI · COCODY</span></div>
+    <section class="community-grid" id="community-grid" aria-live="polite"></section>
+    <section class="community-students-section" id="community-students-section"><div class="community-section-heading"><div><span class="eyebrow"><span class="eyebrow-line"></span> LES ÉTUDIANTS</span><h2>Des visages à rencontrer.</h2></div><p>Les profils privés ne sont pas affichés dans cet espace.</p></div><div class="community-student-grid" id="community-student-grid"></div><div class="community-empty" id="community-empty" hidden>Connecte-toi pour découvrir les profils de la communauté UMECI.</div></section>
+    <section class="community-detail" id="community-detail" hidden><a class="community-back detail-back" href="communaute.html">← Toutes les communautés</a><div class="detail-heading" id="detail-heading"></div><div class="detail-content" id="detail-content"></div></section>
+    <footer class="community-footer"><span>© 2026 CampusConnect · UMECI</span><span>Fais grandir la communauté, une rencontre à la fois.</span><a href="https://umeci.org.ci/" target="_blank" rel="noopener noreferrer">Site officiel UMECI ↗</a><a href="../index.html">Retour à l’actualité ↗</a></footer>
+  </main>
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="../js/supabase-config.js"></script><script src="../js/app.js" defer></script>
+  <script src="../js/community.js" defer></script>
+</body>
+</html>

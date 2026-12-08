@@ -1,165 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>CampusConnect UMECI</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8b0000">
+  <meta name="description" content="CampusConnect, le réseau social des étudiants UMECI.">
+  <title>Fil d’actualité — CampusConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/school-theme.css">
 </head>
-
-<body>
-
-    <!-- En-tête -->
-    <header class="header">
-        <a href="index.html" class="logo">
-            UMECI<span>SOCIAL</span>
-        </a>
-
-        <button id="menu-toggle" class="menu-toggle"
-                aria-label="Ouvrir le menu"
-                aria-expanded="false">
-            ☰
-        </button>
-
-        <nav id="navigation" class="navigation">
-            <a href="#accueil">Accueil</a>
-            <a href="#actualites">Actualités</a>
-            <a href="#communautes">Communautés</a>
-            <a href="pages/connexion.html">Connexion</a>
-        </nav>
-
-        <a href="pages/inscription.html" class="btn-inscription">
-            S'inscrire
-        </a>
-    </header>
-
-    <!-- Contenu principal -->
-    <main id="accueil" class="container">
-
-        <!-- Présentation -->
-        <section class="welcome">
-            <div>
-                <p class="surtitle">LA COMMUNAUTÉ ÉTUDIANTE UMECI</p>
-
-                <h1>Bienvenue sur UMECI SOCIAL</h1>
-
-                <p>
-                    Échange, partage et reste informé de la vie
-                    universitaire avec les autres étudiants.
-                </p>
-
-                <a href="#inscription" class="btn-primary">
-                    Rejoindre la communauté
-                </a>
-            </div>
-        </section>
-
-        <!-- Organisation de la page -->
-        <div class="layout">
-
-            <!-- Menu latéral -->
-            <aside class="sidebar">
-                <h2>Navigation</h2>
-
-                <a href="#accueil">🏠 Accueil</a>
-                <a href="#actualites">📰 Actualités</a>
-                <a href="#communautes">👥 Communautés</a>
-                <a href="#ressources">📚 Ressources</a>
-                <a href="#evenements">📅 Événements</a>
-            </aside>
-
-            <!-- Fil d'actualité -->
-            <section id="actualites" class="feed">
-
-                <div class="section-heading">
-                    <h2>Fil d'actualité</h2>
-                    <span>UMECI SOCIAL</span>
-                </div>
-
-                <!-- Zone de publication -->
-                <div class="card publication-form">
-                    <h3>Partager une information</h3>
-
-                    <textarea
-                        id="post-content"
-                        placeholder="Quoi de neuf sur le campus ?"
-                        rows="3"
-                    ></textarea>
-
-                    <div class="form-footer">
-                        <span>Partage tes idées avec la communauté.</span>
-
-                        <button id="publish-btn" class="btn-primary">
-                            Publier
-                        </button>
-                    </div>
-
-                    <p id="form-message" aria-live="polite"></p>
-                </div>
-
-                <!-- Publications -->
-                <div id="posts-container">
-
-                    <article class="card post">
-                        <div class="post-header">
-                            <div class="avatar">CC</div>
-
-                            <div>
-                                <h3>UMECI SOCIAL</h3>
-                                <p>Publication de bienvenue</p>
-                            </div>
-                        </div>
-
-                        <p>
-                            Bienvenue sur  UMECI SOCIAL !
-                            Cet espace est conçu pour faciliter
-                            les échanges entre étudiants.
-                        </p>
-
-                        <div class="post-actions">
-                            <button disabled>♡ J'aime</button>
-                            <button disabled>💬 Commenter</button>
-                        </div>
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- Informations complémentaires -->
-            <aside class="right-sidebar">
-
-                <div id="communautes" class="card">
-                    <h2>Communautés</h2>
-                    <p>Retrouve les étudiants qui partagent tes intérêts.</p>
-                </div>
-
-                <div id="evenements" class="card">
-                    <h2>Événements</h2>
-                    <p>Découvre les activités de la communauté étudiante.</p>
-                </div>
-
-                <div id="ressources" class="card">
-                    <h2>Ressources</h2>
-                    <p>Un espace pour les documents et supports de cours.</p>
-                </div>
-
-            </aside>
-
+<body data-page="home">
+  <header class="mobile-header">
+    <a class="brand" href="index.html" aria-label="CampusConnect, accueil"><span class="brand-mark">C</span><span>Campus<span class="brand-accent">Connect</span></span></a>
+    <button class="icon-button menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="main-menu">
+      <a class="brand brand-desktop" href="index.html" aria-label="CampusConnect, accueil"><span class="brand-mark">C</span><span>Campus<span class="brand-accent">Connect</span></span></a>
+      <div class="campus-label"><span class="campus-dot"></span> COMMUNAUTÉ UMECI</div>
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a class="nav-link active" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Fil d’actualité</span></a>
+        <a class="nav-link" href="pages/communaute.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg><span>Découvrir</span></a>
+        <a class="nav-link" href="index.html#evenements" data-toast="Les événements du campus sont juste à droite."><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span>Événements</span><span class="nav-count">2</span></a>
+        <a class="nav-link" href="pages/profil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Mon profil</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="note-spark">✳</span><p><strong>Le campus bouge.</strong><br>Et si tu en faisais partie&nbsp;?</p><a href="pages/inscription.html">Rejoindre UMECI <span>↗</span></a></div>
+        <div class="sidebar-user" data-user-card>
+          <span class="avatar avatar-small" data-user-avatar>É</span>
+          <span class="user-copy"><strong data-user-name>Étudiant invité</strong><small data-user-subtitle>Bienvenue sur le campus</small></span>
+          <a class="user-more" href="pages/connexion.html" aria-label="Se connecter">↗</a>
         </div>
-
+      </div>
+    </aside>
+    <main class="main-area">
+      <div class="topbar">
+        <div class="breadcrumb"><span>Communauté</span><span class="crumb-slash">/</span><strong>Fil d’actualité</strong></div>
+        <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="feed-search" type="search" placeholder="Rechercher sur le campus" aria-label="Rechercher sur le campus"><kbd>Ctrl K</kbd></label>
+        <div class="topbar-actions"><button class="icon-button notification-button" type="button" data-toast="Les notifications ne sont pas encore activées dans cette version." aria-label="Notifications (bientôt)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></button><a class="button button-primary top-join" href="pages/inscription.html">Créer un compte <span>↗</span></a></div>
+      </div>
+      <div class="home-layout">
+        <section class="feed-column" aria-labelledby="feed-title">
+          <div class="page-heading social-feed-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> COMMUNAUTÉ UMECI</div><h1 id="feed-title">Fil d’actualité</h1><p>Les idées, les projets et les nouvelles du campus.</p></div><div class="heading-date"><span class="date-dot"></span> Cocody · UMECI</div></div>
+          <div class="story-section"><div class="section-topline"><h2>Stories du campus <span class="live-tag">BIENTÔT</span></h2><button class="text-button" type="button" data-toast="Les stories ne sont pas encore activées dans cette version.">En savoir plus <span>↗</span></button></div><div class="stories" id="stories-list"></div></div>
+          <div class="composer-card"><div class="composer-top"><span class="avatar avatar-composer" data-user-avatar>É</span><button class="composer-input" type="button" data-open-composer>Quoi de neuf sur le campus&nbsp;?</button></div><div class="composer-bottom"><span class="composer-hint"><span class="composer-online"></span> Partage avec la communauté</span><button class="composer-photo-button" type="button" data-open-composer aria-label="Ajouter des photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 20"/></svg> Photo / vidéo</button><button class="button button-primary button-compact" type="button" data-open-composer>Publier <span>↗</span></button></div></div>
+          <div class="feed-toolbar"><div class="feed-tabs" role="tablist" aria-label="Fil d’actualité"><button class="feed-tab active" type="button" role="tab" aria-selected="true" data-feed-filter="all">Pour toi</button><button class="feed-tab" type="button" role="tab" aria-selected="false" data-feed-filter="following">Abonnements</button></div><button class="sort-button" type="button" data-sort-feed><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/></svg> Les plus récents <span>⌄</span></button></div>
+          <div id="feed-posts" class="post-list" aria-live="polite"></div>
+          <div class="feed-end"><span></span><p>Tu es à jour sur le campus.</p><span></span></div>
+        </section>
+        <aside class="right-rail" aria-label="Découvrir le campus">
+          <div class="rail-heading"><span>TON CAMPUS</span><button type="button" class="dots-button" aria-label="Options" data-toast="Tout est prêt pour ta découverte.">···</button></div>
+          <div class="rail-card campus-status"><div class="status-top"><span class="campus-emblem">UM</span><span class="status-live"><i></i> EN LIGNE</span></div><h2>UMECI, Cocody</h2><p>Université Méthodiste de Côte d’Ivoire · Semper altior</p><div class="status-stats"><div><strong>1 284</strong><span>étudiants</span></div><div><strong>38</strong><span>filières</span></div><div><strong>12</strong><span>clubs</span></div></div></div>
+          <div class="rail-section" id="evenements"><div class="rail-title-row"><h2>À venir <span class="rail-badge">02</span></h2><a href="index.html#evenements" data-toast="Voici les prochains rendez-vous du campus.">Calendrier ↗</a></div>
+            <article class="event-card"><div class="event-date"><strong>12</strong><span>DÉC</span></div><div class="event-info"><span class="event-type">CONFÉRENCE</span><h3>Les métiers du numérique</h3><p>Amphi A · 14:00</p><small class="event-going" data-event-attendees="digital-careers" data-base-count="18">18 étudiants intéressés</small></div><button type="button" class="event-add" aria-label="Participer à l’événement" data-event-id="digital-careers" data-event-save>Participer</button></article>
+            <article class="event-card"><div class="event-date date-gold"><strong>16</strong><span>DÉC</span></div><div class="event-info"><span class="event-type type-gold">VIE ÉTUDIANTE</span><h3>Rencontre des associations</h3><p>Jardin central · 10:30</p><small class="event-going" data-event-attendees="associations-fair" data-base-count="32">32 étudiants intéressés</small></div><button type="button" class="event-add" aria-label="Participer à l’événement" data-event-id="associations-fair" data-event-save>Participer</button></article>
+          </div>
+          <div class="rail-section discover-section" id="decouvrir"><div class="rail-title-row"><h2>À rencontrer</h2><a href="pages/communaute.html">Explorer ↗</a></div><div id="suggestions-list"></div></div>
+          <div class="rail-quote"><span class="quote-mark">“</span><p>Les rencontres d’aujourd’hui<br>sont les projets de demain.</p><span class="quote-source">— VIE ÉTUDIANTE UMECI</span><span class="quote-decoration"></span></div>
+          <footer class="rail-footer"><a href="#" data-toast="CampusConnect relie les étudiants de l’UMECI pour partager les actualités, les projets et les événements du campus.">À propos</a><a href="pages/inscription.html#regles">Règles du campus</a><a href="https://umeci.org.ci/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a><span>© 2026 CampusConnect</span></footer>
+        </aside>
+      </div>
     </main>
-
-    <!-- Pied de page -->
-    <footer class="footer">
-        <p>© 2026 CampusConnect UMECI — Projet étudiant</p>
-    </footer>
-
-    <script src="js/app.js"></script>
-
+  </div>
+  <nav class="mobile-nav" aria-label="Navigation mobile"><a class="mobile-nav-item active" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></a><a class="mobile-nav-item" href="pages/communaute.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Découvrir</span></a><button class="mobile-create" type="button" data-open-composer aria-label="Créer une publication"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><a class="mobile-nav-item" href="#evenements"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span>Agenda</span></a><a class="mobile-nav-item" href="pages/profil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profil</span></a></nav>
+  <div class="modal-backdrop" id="composer-modal" hidden><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="composer-title"><div class="modal-heading"><div><span class="eyebrow">TA VOIX COMPTE</span><h2 id="composer-title">Nouvelle publication</h2></div><button class="icon-button" type="button" data-close-modal aria-label="Fermer"><span>×</span></button></div><textarea id="composer-text" maxlength="500" placeholder="Qu’aimerais-tu partager avec la communauté ?" rows="5"></textarea>
+      <div class="photo-dropzone" id="photo-dropzone">
+        <span class="photo-drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 20"/></svg></span>
+        <span class="photo-drop-copy"><strong>Ajoute des photos du campus</strong><small id="photo-help">JPEG, PNG ou WebP · jusqu’à 3 photos · glisse-les ici</small></span>
+        <span class="photo-count" id="photo-count">0 / 3</span>
+        <input class="photo-input" type="file" id="photo-input" accept="image/jpeg,image/png,image/webp" multiple aria-describedby="photo-help">
+        <label class="photo-trigger" for="photo-input"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Choisir des photos</label>
+      </div>
+      <div class="photo-previews" id="photo-previews" aria-live="polite"></div>
+      <div class="modal-footer"><span id="composer-count">0 / 500</span><button class="button button-primary" id="publish-post" type="button">Publier <span>↗</span></button></div></section></div>
+  <div class="modal-backdrop photo-viewer" id="photo-viewer" hidden>
+    <section class="photo-viewer-card" role="dialog" aria-modal="true" aria-label="Aperçu de la photo">
+      <button class="icon-button photo-viewer-close" type="button" id="photo-viewer-close" aria-label="Fermer l’aperçu">×</button>
+      <div class="photo-viewer-stage"><img id="photo-viewer-image" alt=""></div>
+      <div class="photo-viewer-footer"><button type="button" id="photo-viewer-prev" aria-label="Photo précédente">‹</button><span class="photo-viewer-position" id="photo-viewer-position"></span><button type="button" id="photo-viewer-next" aria-label="Photo suivante">›</button></div>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="edit-post-modal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="edit-post-title">
+      <div class="modal-heading"><div><span class="eyebrow">TA PUBLICATION</span><h2 id="edit-post-title">Modifier le message</h2></div><button class="icon-button" type="button" data-close-extra-modal aria-label="Fermer"><span>×</span></button></div>
+      <form id="edit-post-form"><label class="field"><span>Message</span><textarea id="edit-post-text" name="text" maxlength="500" rows="5"></textarea></label><div class="modal-footer"><span id="edit-post-count">0 / 500</span><button class="button button-primary" type="submit">Enregistrer <span>↗</span></button></div></form>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="report-post-modal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="report-post-title">
+      <div class="modal-heading"><div><span class="eyebrow">AIDER À GARDER UN CAMPUS SÛR</span><h2 id="report-post-title">Signaler cette publication</h2></div><button class="icon-button" type="button" data-close-extra-modal aria-label="Fermer"><span>×</span></button></div>
+      <form id="report-post-form"><label class="field"><span>Pourquoi la signales-tu ?</span><select name="reason" required><option value="">Choisir un motif</option><option value="harassment">Harcèlement ou intimidation</option><option value="spam">Spam ou publicité répétée</option><option value="unsafe">Contenu dangereux ou inapproprié</option><option value="other">Autre motif</option></select></label><label class="field"><span>Un détail à ajouter <em>Facultatif</em></span><textarea name="details" maxlength="240" rows="3" placeholder="Décris brièvement ce qui te préoccupe."></textarea></label><div class="modal-footer"><span>La consultation par une équipe de modération reste à configurer.</span><button class="button button-primary" type="submit">Envoyer le signalement</button></div></form>
+    </section>
+  </div>
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="js/supabase-config.js"></script><script src="js/app.js" defer></script><script src="js/home.js" defer></script>
 </body>
 </html>
+

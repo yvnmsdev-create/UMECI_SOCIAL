@@ -1,0 +1,11 @@
+# Fichiers locaux et fichiers sensibles à ne pas publier
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+node_modules/
+npm-debug.log*
+# Rapport interne, conserver hors du dépôt public et du site.
+SECURITY_AUDIT.md
